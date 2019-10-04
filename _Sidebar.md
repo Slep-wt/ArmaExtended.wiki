@@ -1,0 +1,5 @@
+## Functions
+***
+*MySQL
+*Discord
+*SheetsAPI
